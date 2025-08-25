@@ -1,0 +1,70 @@
+.task-card {
+  background: #36454F;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  color: cyan;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 160px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.task-card h3 {
+  font-size: 21px;
+  margin-bottom: 8px;
+  align-self: flex-start;
+  margin-left: 7px;
+}
+
+.task-card p {
+  font-size: 19px;
+  margin: 4px 0;
+  line-height: 1.1;
+  padding: 10px;
+  color: cyan;
+}
+
+.task-desc {
+  background: #0a2a36;
+  padding: 3px;
+  border-radius: 4px;
+
+  color: cyan;
+  font-size: 16px;
+}
+
+.edit-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: orange;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 4px 8px;
+  font-size: 14px;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: darkorange;
+}
+
+.status-btn {
+  align-self: flex-end;
+  background: rgb(2, 218, 247);
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: auto;
+}
+
+.status-btn:hover {
+  background: rgb(2, 218, 247);
+}
